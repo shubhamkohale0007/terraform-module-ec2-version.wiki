@@ -11,6 +11,7 @@
         <li><a href="/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2#attributes">Attributes</a></li>
         <li><a href="/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2#changelog">Changelog</a>
           <ul>
+               <li><a href="/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2#v101-2026-12-15">v1.0.1 (2026-12-15)</a></li>
                <li><a href="/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2#v100-2026-12-15">v1.0.0 (2026-12-15)</a></li>
           </ul>
         </li>

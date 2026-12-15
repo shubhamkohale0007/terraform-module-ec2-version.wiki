@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_ec2" {
-  source = "git::https://github.com/shubhamkohale0007/terraform-module-ec2-version.git?ref=aws/ec2/v1.0.0"
+  source = "git::https://github.com/shubhamkohale0007/terraform-module-ec2-version.git?ref=aws/ec2/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -51,6 +51,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-12-15)
+
+- :twisted_rightwards_arrows:**[PR #4](https://github.com/shubhamkohale0007/terraform-module-ec2-version/pull/4)** - terraform ec2 changes
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:shubhamkohale0007/terraform-module-ec2-version#4 -->
 
 ## `v1.0.0` (2026-12-15)
 

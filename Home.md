@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [aws/ec2](/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2) | v1.0.0 |
+| [aws/ec2](/shubhamkohale0007/terraform-module-ec2-version/wiki/aws∕ec2) | v1.0.1 |
 
 ## How to Use
 
